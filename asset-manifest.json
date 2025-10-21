@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Nature/static/css/main.58d159d6.css",
+    "main.js": "/Nature/static/js/main.22ea7c10.js",
+    "index.html": "/Nature/index.html",
+    "main.58d159d6.css.map": "/Nature/static/css/main.58d159d6.css.map",
+    "main.22ea7c10.js.map": "/Nature/static/js/main.22ea7c10.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.58d159d6.css",
+    "static/js/main.22ea7c10.js"
+  ]
+}
